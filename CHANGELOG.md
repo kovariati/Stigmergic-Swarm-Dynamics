@@ -6,3 +6,9 @@
 - Preserve scientific source and numerical outputs byte for byte; add repository documentation, anonymous metadata, checksum tools and smoke tests.
 - No new simulations or scientific results are introduced by packaging.
 - Project identity, public URL, author records, final licence and DOI are to be confirmed after review.
+
+## Repository maintenance (no scientific version change)
+
+- Remove mandatory repository and result hash checks; keep metadata and Python syntax checks and the smoke tests.
+- Move archived v032 numerical summary checks to the optional `--results` mode.
+- No changes to the scientific source or numerical outputs.

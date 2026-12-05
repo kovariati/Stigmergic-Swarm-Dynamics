@@ -34,7 +34,7 @@ The material provides reference implementations for bounded stigmergic feedback,
 | `sensitivity_inputs/` | Seven full-precision sensitivity envelopes |
 | `targeted_ac/` | Targeted configurations and run scripts |
 | `radial_and_step_runs/`, `extended_studies/` | Radial witness, step studies, capability and sensitivity audits |
-| `tools/`, `tests/` | Metadata and package-integrity tools, smoke tests |
+| `tools/`, `tests/` | Metadata and syntax validation tools, smoke tests |
 | `PROJECT_METADATA.json` | Canonical anonymous metadata |
 
 ## Quick start
@@ -49,11 +49,13 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLBACKEND=Agg
 python -m unittest discover -s tests -v
 ```
 
-For full archived results, obtain `Stigmergic-Swarm-Dynamics-v0.32.0-RESULTS.zip` and its SHA-256 sidecar from the accompanying release. Extract its contents into the repository root, preserving paths. Alternatively extract `Stigmergic-Swarm-Dynamics-v0.32.0-REPRODUCIBILITY.zip` into a separate directory for a self-contained source + result layout.
+For full archived results, obtain `Stigmergic-Swarm-Dynamics-v0.32.0-RESULTS.zip` from the accompanying release. Extract its contents into the repository root, preserving paths. Alternatively extract `Stigmergic-Swarm-Dynamics-v0.32.0-REPRODUCIBILITY.zip` into a separate directory for a self-contained source + result layout.
 
 ```bash
 python tools/validate_repository.py --results
 ```
+
+The default repository check does not compare file hashes or enforce archived numerical totals. The optional `--results` check tests selected artefact presence and the v032 summary identities; it does not verify every archived file.
 
 Run in-place scientific audits only in a disposable copy: `python analysis_data/audit_retained.py`, `python extended_studies/audit_capability_witnesses.py`. See [execution instructions](README_RUNNING.md) and [reproduction levels](REPRODUCTION_LEVELS.md) for all campaigns and caveats.
 
