@@ -2,7 +2,7 @@
 
 > Analytical and numerical reproduction materials for bounded evaporating-trail stigmergic swarms, with affine, synthetic AC and OpenDSS voltage-control experiments.
 
-Version: 0.32.0; unpublished manuscript; anonymized review package.
+Version: 1.0.0; unpublished manuscript; anonymized review package.
 
 - README.md: scientific overview and limitations
 - README_RUNNING.md: experiment commands

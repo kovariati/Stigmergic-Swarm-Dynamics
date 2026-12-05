@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.0 — software release designation
+
+- Align software metadata, citation exports, release asset names and preview to v1.0.0.
+- Preserve the original PaperA1_v032 scientific source and numerical results.
+- Record the rights holder’s MIT choice for project-owned software; retain third-party terms and anonymous citation metadata.
+- Keep mandatory SHA checks disabled; no new scientific results.
+
 ## v0.32.0 — anonymous review packaging of source v032
 
 - Separate the lightweight GitHub tree from the complete numerical results and standalone reproduction archive.

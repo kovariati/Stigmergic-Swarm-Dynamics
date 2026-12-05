@@ -1,10 +1,10 @@
 # Collective Stability, Oscillations and Exponential Multistability in Stigmergic Swarms with Bounded Evaporating Trails
 
-![Review version](https://img.shields.io/badge/review%20package-v0.32.0-5865a6)
+![Software version](https://img.shields.io/badge/software-v1.0.0-5865a6)
 
 **Code, results and reproducibility materials for an unpublished manuscript.**
 
-**Project:** Stigmergic-Swarm-Dynamics · **Version:** `v0.32.0` · **Status:** anonymous review package. No article or software DOI has been assigned in this package. The version label identifies the supplied v032 result set; it does not assert a published release.
+**Project:** Stigmergic-Swarm-Dynamics · **Version:** `v1.0.0` · **Status:** anonymous review package. No article or software DOI has been assigned in this package. The software version v1.0.0 identifies the supplied v032 scientific result set; the associated manuscript is not yet published.
 
 ## What is this project?
 
@@ -49,7 +49,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLBACKEND=Agg
 python -m unittest discover -s tests -v
 ```
 
-For full archived results, obtain `Stigmergic-Swarm-Dynamics-v0.32.0-RESULTS.zip` from the accompanying release. Extract its contents into the repository root, preserving paths. Alternatively extract `Stigmergic-Swarm-Dynamics-v0.32.0-REPRODUCIBILITY.zip` into a separate directory for a self-contained source + result layout.
+For full archived results, obtain `Stigmergic-Swarm-Dynamics-v1.0.0-RESULTS.zip` from the accompanying release. Extract its contents into the repository root, preserving paths. Alternatively extract `Stigmergic-Swarm-Dynamics-v1.0.0-REPRODUCIBILITY.zip` into a separate directory for a self-contained source + result layout.
 
 ```bash
 python tools/validate_repository.py --results
@@ -65,4 +65,4 @@ Analytical guarantees apply to their stipulated frozen-input, bounded-trail and 
 
 ## Citation, data and licence
 
-This version intentionally omits all project author names and personal identifiers. Anonymous citation exports are provided in `CITATION.bib` and `CITATION.ris`; `CITATION.cff` is deferred until a real author can be supplied. The article and software DOI, final citation and public licence will be added only when confirmed. See [data availability](DATA_AVAILABILITY.md), [reuse policy](REUSE_POLICY.md), and [third-party notices](THIRD_PARTY_NOTICES.md). Use [CONTRIBUTING.md](CONTRIBUTING.md) for reproducibility reports.
+This version intentionally omits all project author names and personal identifiers. Anonymous citation exports are provided in `CITATION.bib` and `CITATION.ris`; `CITATION.cff` is deferred until a real author can be supplied. The project-owned source code is designated MIT by its rights holder; third-party terms remain separate. Article and software DOIs and final named citation metadata will be added only when confirmed. See [data availability](DATA_AVAILABILITY.md), [reuse policy](REUSE_POLICY.md), and [third-party notices](THIRD_PARTY_NOTICES.md). Use [CONTRIBUTING.md](CONTRIBUTING.md) for reproducibility reports.
