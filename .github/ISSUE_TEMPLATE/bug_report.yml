@@ -1,0 +1,10 @@
+name: Bug report
+description: Report a source or documentation defect
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: report
+    attributes:
+      label: Version, steps, expected and actual behavior
+    validations:
+      required: true

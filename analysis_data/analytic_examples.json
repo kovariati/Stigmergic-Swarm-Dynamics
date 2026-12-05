@@ -1,0 +1,85 @@
+{
+  "rectangular_and_heterogeneous": [
+    {
+      "case": "rectangular_h0.65",
+      "h": 0.65,
+      "amplitude_A": [
+        0.8450000000000001,
+        0.8450000000000001,
+        0.8450000000000001
+      ],
+      "amplitude_B": [
+        0.8450000000000001,
+        0.8450000000000001,
+        0.8450000000000001
+      ],
+      "radius": 0.02,
+      "starts": 256,
+      "max_capture_error": 2.220446049250313e-16,
+      "reset_margin": 0.23985
+    },
+    {
+      "case": "rectangular_h0.8",
+      "h": 0.8,
+      "amplitude_A": [
+        1,
+        1,
+        1
+      ],
+      "amplitude_B": [
+        1,
+        1,
+        1
+      ],
+      "radius": 0.02,
+      "starts": 256,
+      "max_capture_error": 0.0,
+      "reset_margin": 0.3600000000000002
+    },
+    {
+      "case": "heterogeneous",
+      "h": 0.65,
+      "amplitude_A": [
+        0.8748558,
+        0.8514246000000002,
+        0.8282403999999999
+      ],
+      "amplitude_B": [
+        0.8621158,
+        0.8713146,
+        0.8216754
+      ],
+      "radius": 0.015,
+      "starts": 256,
+      "max_capture_error": 0.0,
+      "reset_margin": 0.2133766289200001,
+      "actuator_margin": 0.21731999400000013
+    }
+  ],
+  "zero_reset": {
+    "v": [
+      0.07999999999999999,
+      0.0
+    ],
+    "xi": 0.10880000000000001,
+    "L_Z_bound": 7.24,
+    "eta_max": 0.013203883495145632,
+    "eta_test": 0.010563106796116507,
+    "tests": 256,
+    "max_phase_shift": 0.010522704227722196
+  },
+  "baseline_margins": {
+    "monitor": {
+      "min_violation": 0.0130996248071314,
+      "min_interior_margin": 0.006966700505645074,
+      "compliant": 24,
+      "noncompliant": 24
+    },
+    "all": {
+      "min_violation": 0.0071557031374304,
+      "min_interior_margin": 0.0029821972899439775,
+      "compliant": 14,
+      "noncompliant": 34
+    }
+  }
+}

@@ -1,0 +1,96 @@
+Clear
+
+! ============================================================================
+! IEEE33Bw.dss
+! ============================================================================
+! IEEE 33-bus Baran-Wu radial distribution feeder, 12.66 kV LL,
+! balanced 3-phase, 32 wye-PQ loads, 32 in-service lines.
+!
+! Source: parameters extracted from pandapower's pn.case33bw() output
+! at development time. The 5 tie switches from the original Baran-Wu
+! 1989 paper are NOT included (they are out-of-service in pn.case33bw()
+! and not part of the radial spine).
+!
+! Compiled by FeederBench (feeder_env.py) through
+! dss_backend/feeder_configs.py.
+! ============================================================================
+
+New Circuit.IEEE33Bw  bus1=0  basekv=12.66  pu=1.0  phases=3  MVAsc3=1e9  MVAsc1=1e9
+
+! ----------------------------------------------------------------------------
+! Lines (3-phase balanced, R0=R1, X0=X1)
+! ----------------------------------------------------------------------------
+
+New Line.b0_b1  bus1=0.1.2.3  bus2=1.1.2.3  phases=3  length=1.0  units=km  R1=0.0922  X1=0.047  R0=0.0922  X0=0.047  C1=0  C0=0
+New Line.b1_b2  bus1=1.1.2.3  bus2=2.1.2.3  phases=3  length=1.0  units=km  R1=0.493  X1=0.2511  R0=0.493  X0=0.2511  C1=0  C0=0
+New Line.b2_b3  bus1=2.1.2.3  bus2=3.1.2.3  phases=3  length=1.0  units=km  R1=0.366  X1=0.1864  R0=0.366  X0=0.1864  C1=0  C0=0
+New Line.b3_b4  bus1=3.1.2.3  bus2=4.1.2.3  phases=3  length=1.0  units=km  R1=0.3811  X1=0.1941  R0=0.3811  X0=0.1941  C1=0  C0=0
+New Line.b4_b5  bus1=4.1.2.3  bus2=5.1.2.3  phases=3  length=1.0  units=km  R1=0.819  X1=0.707  R0=0.819  X0=0.707  C1=0  C0=0
+New Line.b5_b6  bus1=5.1.2.3  bus2=6.1.2.3  phases=3  length=1.0  units=km  R1=0.1872  X1=0.6188  R0=0.1872  X0=0.6188  C1=0  C0=0
+New Line.b6_b7  bus1=6.1.2.3  bus2=7.1.2.3  phases=3  length=1.0  units=km  R1=0.7114  X1=0.2351  R0=0.7114  X0=0.2351  C1=0  C0=0
+New Line.b7_b8  bus1=7.1.2.3  bus2=8.1.2.3  phases=3  length=1.0  units=km  R1=1.03  X1=0.74  R0=1.03  X0=0.74  C1=0  C0=0
+New Line.b8_b9  bus1=8.1.2.3  bus2=9.1.2.3  phases=3  length=1.0  units=km  R1=1.044  X1=0.74  R0=1.044  X0=0.74  C1=0  C0=0
+New Line.b9_b10  bus1=9.1.2.3  bus2=10.1.2.3  phases=3  length=1.0  units=km  R1=0.1966  X1=0.065  R0=0.1966  X0=0.065  C1=0  C0=0
+New Line.b10_b11  bus1=10.1.2.3  bus2=11.1.2.3  phases=3  length=1.0  units=km  R1=0.3744  X1=0.1238  R0=0.3744  X0=0.1238  C1=0  C0=0
+New Line.b11_b12  bus1=11.1.2.3  bus2=12.1.2.3  phases=3  length=1.0  units=km  R1=1.468  X1=1.155  R0=1.468  X0=1.155  C1=0  C0=0
+New Line.b12_b13  bus1=12.1.2.3  bus2=13.1.2.3  phases=3  length=1.0  units=km  R1=0.5416  X1=0.7129  R0=0.5416  X0=0.7129  C1=0  C0=0
+New Line.b13_b14  bus1=13.1.2.3  bus2=14.1.2.3  phases=3  length=1.0  units=km  R1=0.591  X1=0.526  R0=0.591  X0=0.526  C1=0  C0=0
+New Line.b14_b15  bus1=14.1.2.3  bus2=15.1.2.3  phases=3  length=1.0  units=km  R1=0.7463  X1=0.545  R0=0.7463  X0=0.545  C1=0  C0=0
+New Line.b15_b16  bus1=15.1.2.3  bus2=16.1.2.3  phases=3  length=1.0  units=km  R1=1.289  X1=1.721  R0=1.289  X0=1.721  C1=0  C0=0
+New Line.b16_b17  bus1=16.1.2.3  bus2=17.1.2.3  phases=3  length=1.0  units=km  R1=0.732  X1=0.574  R0=0.732  X0=0.574  C1=0  C0=0
+New Line.b1_b18  bus1=1.1.2.3  bus2=18.1.2.3  phases=3  length=1.0  units=km  R1=0.164  X1=0.1565  R0=0.164  X0=0.1565  C1=0  C0=0
+New Line.b18_b19  bus1=18.1.2.3  bus2=19.1.2.3  phases=3  length=1.0  units=km  R1=1.5042  X1=1.3554  R0=1.5042  X0=1.3554  C1=0  C0=0
+New Line.b19_b20  bus1=19.1.2.3  bus2=20.1.2.3  phases=3  length=1.0  units=km  R1=0.4095  X1=0.4784  R0=0.4095  X0=0.4784  C1=0  C0=0
+New Line.b20_b21  bus1=20.1.2.3  bus2=21.1.2.3  phases=3  length=1.0  units=km  R1=0.7089  X1=0.9373  R0=0.7089  X0=0.9373  C1=0  C0=0
+New Line.b2_b22  bus1=2.1.2.3  bus2=22.1.2.3  phases=3  length=1.0  units=km  R1=0.4512  X1=0.3083  R0=0.4512  X0=0.3083  C1=0  C0=0
+New Line.b22_b23  bus1=22.1.2.3  bus2=23.1.2.3  phases=3  length=1.0  units=km  R1=0.898  X1=0.7091  R0=0.898  X0=0.7091  C1=0  C0=0
+New Line.b23_b24  bus1=23.1.2.3  bus2=24.1.2.3  phases=3  length=1.0  units=km  R1=0.896  X1=0.7011  R0=0.896  X0=0.7011  C1=0  C0=0
+New Line.b5_b25  bus1=5.1.2.3  bus2=25.1.2.3  phases=3  length=1.0  units=km  R1=0.203  X1=0.1034  R0=0.203  X0=0.1034  C1=0  C0=0
+New Line.b25_b26  bus1=25.1.2.3  bus2=26.1.2.3  phases=3  length=1.0  units=km  R1=0.2842  X1=0.1447  R0=0.2842  X0=0.1447  C1=0  C0=0
+New Line.b26_b27  bus1=26.1.2.3  bus2=27.1.2.3  phases=3  length=1.0  units=km  R1=1.059  X1=0.9337  R0=1.059  X0=0.9337  C1=0  C0=0
+New Line.b27_b28  bus1=27.1.2.3  bus2=28.1.2.3  phases=3  length=1.0  units=km  R1=0.8042  X1=0.7006  R0=0.8042  X0=0.7006  C1=0  C0=0
+New Line.b28_b29  bus1=28.1.2.3  bus2=29.1.2.3  phases=3  length=1.0  units=km  R1=0.5075  X1=0.2585  R0=0.5075  X0=0.2585  C1=0  C0=0
+New Line.b29_b30  bus1=29.1.2.3  bus2=30.1.2.3  phases=3  length=1.0  units=km  R1=0.9744  X1=0.963  R0=0.9744  X0=0.963  C1=0  C0=0
+New Line.b30_b31  bus1=30.1.2.3  bus2=31.1.2.3  phases=3  length=1.0  units=km  R1=0.3105  X1=0.3619  R0=0.3105  X0=0.3619  C1=0  C0=0
+New Line.b31_b32  bus1=31.1.2.3  bus2=32.1.2.3  phases=3  length=1.0  units=km  R1=0.341  X1=0.5302  R0=0.341  X0=0.5302  C1=0  C0=0
+
+! ----------------------------------------------------------------------------
+! Loads (3-phase wye PQ totals)
+! ----------------------------------------------------------------------------
+
+New Load.L_1  bus1=1.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=100.0  kvar=60.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_2  bus1=2.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=90.0  kvar=40.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_3  bus1=3.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=120.0  kvar=80.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_4  bus1=4.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=30.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_5  bus1=5.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=20.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_6  bus1=6.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=200.0  kvar=100.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_7  bus1=7.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=200.0  kvar=100.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_8  bus1=8.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=20.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_9  bus1=9.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=20.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_10  bus1=10.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=45.0  kvar=30.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_11  bus1=11.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=35.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_12  bus1=12.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=35.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_13  bus1=13.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=120.0  kvar=80.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_14  bus1=14.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=10.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_15  bus1=15.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=20.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_16  bus1=16.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=20.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_17  bus1=17.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=90.0  kvar=40.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_18  bus1=18.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=90.0  kvar=40.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_19  bus1=19.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=90.0  kvar=40.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_20  bus1=20.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=90.0  kvar=40.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_21  bus1=21.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=90.0  kvar=40.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_22  bus1=22.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=90.0  kvar=50.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_23  bus1=23.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=420.0  kvar=200.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_24  bus1=24.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=420.0  kvar=200.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_25  bus1=25.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=25.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_26  bus1=26.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=25.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_27  bus1=27.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=20.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_28  bus1=28.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=120.0  kvar=70.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_29  bus1=29.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=200.0  kvar=600.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_30  bus1=30.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=150.0  kvar=70.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_31  bus1=31.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=210.0  kvar=100.0  Vminpu=0.0  Vmaxpu=2.0
+New Load.L_32  bus1=32.1.2.3  phases=3  conn=wye  model=1  kV=12.66  kW=60.0  kvar=40.0  Vminpu=0.0  Vmaxpu=2.0
+
+Set VoltageBases=[12.66]
+CalcVoltageBases
+Solve

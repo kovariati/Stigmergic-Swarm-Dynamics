@@ -1,0 +1,56 @@
+{
+  "baseline_configurations": 48,
+  "baseline_runs": 288,
+  "resolved_states": 14400,
+  "max_abs_resolve_minus_stored_all_violation": 1.535902094373931e-05,
+  "crosstab": {
+    "compliance_all_nodes": {
+      "All nodes comply": {
+        "Not settled": 4,
+        "Settled": 10
+      },
+      "Monitor noncompliant": {
+        "Not settled": 4,
+        "Settled": 20
+      },
+      "Monitor-only": {
+        "Not settled": 2,
+        "Settled": 8
+      }
+    },
+    "compliance_feeder_nodes": {
+      "Feeder nodes comply": {
+        "Not settled": 4,
+        "Settled": 14
+      },
+      "Monitor noncompliant": {
+        "Not settled": 4,
+        "Settled": 20
+      },
+      "Monitor-only": {
+        "Not settled": 2,
+        "Settled": 4
+      }
+    }
+  },
+  "targeted": [
+    {
+      "feeder": "IEEE123",
+      "runs": 20,
+      "all_ok": 0,
+      "feeder_ok": 0
+    },
+    {
+      "feeder": "IEEE13",
+      "runs": 20,
+      "all_ok": 0,
+      "feeder_ok": 0
+    },
+    {
+      "feeder": "IEEE33Bw",
+      "runs": 20,
+      "all_ok": 20,
+      "feeder_ok": 20
+    }
+  ]
+}

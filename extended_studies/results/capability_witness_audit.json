@@ -1,0 +1,10 @@
+{
+  "cases": 12,
+  "objectives": 36,
+  "objective_specific_counts": 84419,
+  "command_level_search_calls": 82895,
+  "recheck_calls": 36,
+  "zero_rechecked_objectives": 18,
+  "max_search_value_difference_pu": 6.144112996153694e-13,
+  "max_witness_recheck_difference_pu": 9.428124947419292e-12
+}

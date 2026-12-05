@@ -1,0 +1,10 @@
+{
+  "solver": "DSS C-API Library version 0.14.5 revision 87d85c2622c8281b92255335bc7c09b11191b21d based on OpenDSS SVN 3723 [FPC 3.2.2] (64-bit build) MVMULT INCREMENTAL_Y CONTEXT_API PM 20240329033721; License Status: Open \nDSS-Python version: 0.15.7\nOpenDSSDirect.py version: 0.9.4",
+  "steps": 300,
+  "runs": 60,
+  "updates": 18000,
+  "stored_states": 18060,
+  "tail": 50,
+  "lag_max": 32,
+  "tolerance": 1e-07
+}

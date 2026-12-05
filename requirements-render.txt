@@ -1,0 +1,3 @@
+# Optional figure rendering; versions present in the packaging test environment.
+PyMuPDF==1.26.7
+Pillow==12.3.0

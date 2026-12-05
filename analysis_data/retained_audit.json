@@ -1,0 +1,88 @@
+{
+  "baseline": {
+    "configurations": 48,
+    "trajectories": 288,
+    "states": 173088,
+    "updates": 172800,
+    "excluded_configurations": 6,
+    "max_command_error_kvar": 2.8421709430404007e-13,
+    "max_update_error": 4.440892098500626e-16,
+    "max_summary_error": 0.0,
+    "max_capability_excess_kvar": 0.0,
+    "observed_period2_configurations": 4
+  },
+  "followup": {
+    "trajectories": 333,
+    "states": 187533,
+    "updates": 187200,
+    "groups": {
+      "results/basin123": 72,
+      "results/basin13": 72,
+      "results/extra123": 9,
+      "results/extra13": 9,
+      "results/extra33": 9,
+      "results/large12": 18,
+      "results/large30": 18,
+      "results/limits123": 36,
+      "results/limits13": 36,
+      "extended/large12": 9,
+      "extended/large30": 9,
+      "tight/tight": 36
+    },
+    "max_command_error_kvar": 2.2737367544323206e-13,
+    "max_trail_error": 4.440892098500626e-16,
+    "max_extended_prefix_trail_error": 0.0
+  },
+  "long": {
+    "trajectories": 12,
+    "states": 36012,
+    "updates": 36000,
+    "max_command_error_kvar": 2.8421709430404007e-13,
+    "max_trail_error": 2.220446049250313e-16,
+    "prefix_error": 0.0
+  },
+  "tuned": {
+    "trajectories": 6,
+    "states": 15006,
+    "updates": 15000,
+    "max_command_error_kvar": 2.842170943040401e-14,
+    "max_trail_error": 6.661338147750939e-16
+  },
+  "targeted": {
+    "data": {
+      "trajectories": 60,
+      "states": 2940,
+      "updates": 2880,
+      "max_command_error_kvar": 5.684341886080802e-14,
+      "max_trail_error": 1.1102230246251565e-16,
+      "prefix_error": 0.0
+    },
+    "followup": {
+      "trajectories": 6,
+      "states": 3606,
+      "updates": 3600,
+      "max_command_error_kvar": 6.394884621840902e-14,
+      "max_trail_error": 0.0,
+      "prefix_error": 0.0
+    }
+  },
+  "original_total": {
+    "trajectories": 639,
+    "states": 411639,
+    "updates": 411000
+  },
+  "targeted_total": {
+    "trajectories": 66,
+    "states": 6546,
+    "updates": 6480
+  },
+  "combined": {
+    "trajectories": 705,
+    "states": 418185,
+    "updates": 417480
+  },
+  "targeted_configurations": 15,
+  "older_matrix_records": 67,
+  "targeted_exact_H_matches": [],
+  "min_H_entrywise_max_difference": 0.1486006162255069
+}

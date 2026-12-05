@@ -1,0 +1,16 @@
+name: Reproducibility issue
+description: Report a numerical or execution discrepancy
+title: "[Reproduction]: "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Package version, environment and command
+    validations:
+      required: true
+  - type: textarea
+    id: discrepancy
+    attributes:
+      label: Expected and observed result (remove identifying information)
+    validations:
+      required: true

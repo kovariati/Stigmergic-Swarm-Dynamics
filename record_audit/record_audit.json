@@ -1,0 +1,94 @@
+{
+  "baseline": {
+    "configurations": 48,
+    "trajectories": 288,
+    "states": 173088,
+    "updates": 172800,
+    "excluded_configurations": 6,
+    "max_command_error_kvar": 2.8421709430404007e-13,
+    "max_update_error": 4.440892098500626e-16,
+    "max_summary_error": 0.0,
+    "max_capability_excess_kvar": 0.0,
+    "observed_period2_configurations": 4
+  },
+  "long": {
+    "trajectories": 12,
+    "states": 36012,
+    "updates": 36000,
+    "max_command_error_kvar": 2.8421709430404007e-13,
+    "max_trail_error": 2.220446049250313e-16,
+    "max_baseline_prefix_difference": 0.0
+  },
+  "followup": {
+    "trajectories": 333,
+    "states": 187533,
+    "updates": 187200,
+    "groups": {
+      "results/basin123": 72,
+      "results/basin13": 72,
+      "results/extra123": 9,
+      "results/extra13": 9,
+      "results/extra33": 9,
+      "results/large12": 18,
+      "results/large30": 18,
+      "results/limits123": 36,
+      "results/limits13": 36,
+      "extended/large12": 9,
+      "extended/large30": 9,
+      "tight/tight": 36
+    },
+    "max_command_error_kvar": 2.2737367544323206e-13,
+    "max_trail_error": 4.440892098500626e-16,
+    "max_extended_prefix_trail_error": 0.0
+  },
+  "tuned": {
+    "trajectories": 6,
+    "states": 15006,
+    "updates": 15000,
+    "max_command_error_kvar": 2.842170943040401e-14,
+    "max_trail_error": 6.661338147750939e-16
+  },
+  "joint_counts": [
+    [
+      10,
+      8,
+      20
+    ],
+    [
+      4,
+      2,
+      4
+    ]
+  ],
+  "totals": {
+    "trajectories": 639,
+    "states": 411639,
+    "updates": 411000
+  },
+  "selected_powerflow": {
+    "engine": "DSS C-API Library version 0.14.5 revision 87d85c2622c8281b92255335bc7c09b11191b21d based on OpenDSS SVN 3723 [FPC 3.2.2] (64-bit build) MVMULT INCREMENTAL_Y CONTEXT_API PM 20240329033721; License Status: Open \nDSS-Python version: 0.15.7\nOpenDSSDirect.py version: 0.9.4",
+    "selected_resolves": 864,
+    "solver_tolerance": 1e-10,
+    "node_counts": {
+      "IEEE123": 278,
+      "IEEE13": 41,
+      "IEEE33Bw": 99
+    },
+    "max_monitor_voltage_difference_pu": 1.7993806100347065e-05,
+    "max_all_node_extrema_difference_pu": 1.6571513846042052e-05,
+    "max_generator_p_error_kw": 1.6553769910387928e-08,
+    "max_generator_q_error_kvar": 2.7628004772850545e-08
+  },
+  "synthetic": {
+    "trajectories": 468,
+    "identical_files": {
+      "extension/ac_summary.csv": true,
+      "extension/ac_traces.csv": true,
+      "extension/models.json": true,
+      "extension/checks.json": true,
+      "ac_pilot/summary.csv": true,
+      "ac_pilot/traces.csv": true,
+      "ac_pilot/metadata.json": true
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Tested with CPython 3.13 on Linux x86_64.
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+matplotlib==3.10.8
+tqdm==4.67.3
+# OpenDSS simulations (DSS-Extensions); SHA-256 of the PyPI wheels used:
+dss_python_backend==0.14.5  # ac31301222f58f148c145847fa08bfcea934b4ea1097e5788d164d4dcf0a09d1 (cp37-abi3-manylinux_2_28_x86_64)
+dss_python==0.15.7          # 86359b60e103f5ff038adabb3af424e97857cf98d5c43a042d08795d3ba2dd3d
+opendssdirect.py==0.9.4     # 532c80c7eca048ea1580bf204e351f1e9295bf7ed62789f96629e11323de9ae5

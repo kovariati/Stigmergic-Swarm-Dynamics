@@ -1,0 +1,13 @@
+# Collective Stability, Oscillations and Exponential Multistability in Stigmergic Swarms with Bounded Evaporating Trails
+
+> Analytical and numerical reproduction materials for bounded evaporating-trail stigmergic swarms, with affine, synthetic AC and OpenDSS voltage-control experiments.
+
+Version: 0.32.0; unpublished manuscript; anonymized review package.
+
+- README.md: scientific overview and limitations
+- README_RUNNING.md: experiment commands
+- REPRODUCTION_LEVELS.md: validation levels
+- DATA_AVAILABILITY.md: data and provenance
+- PROJECT_METADATA.json: canonical metadata
+
+Search terms: stigmergy; swarm intelligence; collective stability; multistability; bounded evaporating trails; discrete-time dynamics; period-two oscillations; Volt/VAR control; distribution networks

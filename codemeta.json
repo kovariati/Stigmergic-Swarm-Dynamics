@@ -1,0 +1,24 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "name": "Stigmergic-Swarm-Dynamics",
+  "description": "Analytical and numerical reproduction materials for bounded evaporating-trail stigmergic swarms, with affine, synthetic AC and OpenDSS voltage-control experiments.",
+  "version": "0.32.0",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "CPython 3.13; Linux x86_64",
+  "keywords": [
+    "stigmergy",
+    "swarm intelligence",
+    "collective stability",
+    "multistability",
+    "bounded evaporating trails",
+    "discrete-time dynamics",
+    "period-two oscillations",
+    "Volt/VAR control",
+    "distribution networks"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "Collective Stability, Oscillations and Exponential Multistability in Stigmergic Swarms with Bounded Evaporating Trails"
+  }
+}

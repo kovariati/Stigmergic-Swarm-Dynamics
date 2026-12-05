@@ -1,0 +1,50 @@
+{
+  "name": "Stigmergic-Swarm-Dynamics",
+  "title": "Collective Stability, Oscillations and Exponential Multistability in Stigmergic Swarms with Bounded Evaporating Trails",
+  "version": "0.32.0",
+  "source_version": "PaperA1_v032",
+  "status": "unpublished manuscript; anonymized review package",
+  "authors": [],
+  "article_doi": null,
+  "software_doi": null,
+  "repository_url": null,
+  "release_url": null,
+  "release_date": null,
+  "license": null,
+  "description": "Analytical and numerical reproduction materials for bounded evaporating-trail stigmergic swarms, with affine, synthetic AC and OpenDSS voltage-control experiments.",
+  "keywords": [
+    "stigmergy",
+    "swarm intelligence",
+    "collective stability",
+    "multistability",
+    "bounded evaporating trails",
+    "discrete-time dynamics",
+    "period-two oscillations",
+    "Volt/VAR control",
+    "distribution networks"
+  ],
+  "topics": [
+    "stigmergy",
+    "swarm-intelligence",
+    "multi-agent-systems",
+    "nonlinear-dynamics",
+    "dynamical-systems",
+    "stability-analysis",
+    "multistability",
+    "oscillations",
+    "discrete-time",
+    "distributed-control",
+    "volt-var-control",
+    "smart-grid",
+    "distribution-networks",
+    "opendss",
+    "power-systems",
+    "computational-experiments",
+    "research-software",
+    "reproducibility"
+  ],
+  "assets": [
+    "Stigmergic-Swarm-Dynamics-v0.32.0-RESULTS.zip",
+    "Stigmergic-Swarm-Dynamics-v0.32.0-REPRODUCIBILITY.zip"
+  ]
+}
